@@ -10,6 +10,9 @@ npm install
 npm run repro
 ```
 
+The broken output is committed in [`dist/`](dist/) so it can be audited without running
+anything — `npm run repro` regenerates it.
+
 ## Bug 1 — imports used only in the template are dropped
 
 [`src/SilentDrop.vue`](src/SilentDrop.vue) imports `Child` and uses it only in the template.
