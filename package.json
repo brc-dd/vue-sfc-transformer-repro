@@ -1,0 +1,19 @@
+{
+  "name": "vue-sfc-transformer-repro",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Reproduction: vue-sfc-transformer rolldown plugin drops template-only imports and synthesizes `export {}` in <script setup>",
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs",
+    "repro:oxc": "node oxc-direct.mjs"
+  },
+  "dependencies": {
+    "@volar/typescript": "^2.4.28",
+    "@vue/language-core": "^3.3.10",
+    "rolldown": "^1.2.5",
+    "typescript": "^6.0.3",
+    "vue": "^3.5.41",
+    "vue-sfc-transformer": "^0.2.5"
+  }
+}
